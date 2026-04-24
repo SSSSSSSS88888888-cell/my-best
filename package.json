@@ -1,0 +1,9 @@
+{
+  "name": "my-best",
+  "version": "1.0.0",
+  "description": "マイベスト記録 - App #44 of 100 Web Apps Challenge",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
